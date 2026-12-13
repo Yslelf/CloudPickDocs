@@ -1,5 +1,6 @@
 ---
 title: 控件概览
+permalink: /controls/overview
 date: 2026-09-09 23:55:00
 article: false
 pageStyle: default
@@ -15,27 +16,27 @@ sidebarSort: 1
 ## 布局容器
 
 <div class="control-grid">
-  <a class="control-card" href="./01.布局容器/grid.html">
+  <a class="control-card" href="./grid">
     <span class="control-icon">▦</span>
     <span class="control-info"><strong>Grid</strong><small>使用行和列组织复杂界面，也可以让子控件相互叠放。</small></span>
   </a>
-  <a class="control-card" href="./01.布局容器/stack-panel.html">
+  <a class="control-card" href="./stack-panel">
     <span class="control-icon">☷</span>
     <span class="control-info"><strong>StackPanel</strong><small>将子控件沿水平或垂直方向依次排列。</small></span>
   </a>
-  <a class="control-card" href="./01.布局容器/wrap-panel.html">
+  <a class="control-card" href="./wrap-panel">
     <span class="control-icon">↵</span>
     <span class="control-info"><strong>WrapPanel</strong><small>顺序排列子控件，并在空间不足时自动换行。</small></span>
   </a>
-  <a class="control-card" href="./01.布局容器/scroll-view.html">
+<a class="control-card" href="./scroll-viewer">
     <span class="control-icon">↕</span>
-    <span class="control-info"><strong>ScrollView</strong><small>在内容超出显示区域时提供滚动浏览能力。</small></span>
+<span class="control-info"><strong>ScrollViewer</strong><small>在内容超出显示区域时提供滚动浏览能力。</small></span>
   </a>
-  <a class="control-card" href="./01.布局容器/border.html">
+  <a class="control-card" href="./border">
     <span class="control-icon">□</span>
     <span class="control-info"><strong>Border</strong><small>为单个子控件添加背景、边框和圆角。</small></span>
   </a>
-  <a class="control-card" href="./01.布局容器/canvas.html">
+  <a class="control-card" href="./canvas">
     <span class="control-icon">⌖</span>
     <span class="control-info"><strong>Canvas</strong><small>使用绝对坐标自由放置子控件。</small></span>
   </a>
@@ -44,15 +45,15 @@ sidebarSort: 1
 ## 文本与输入
 
 <div class="control-grid">
-  <a class="control-card" href="./02.文本与输入/text-block.html">
+  <a class="control-card" href="./text-block">
     <span class="control-icon">T</span>
     <span class="control-info"><strong>TextBlock</strong><small>显示普通文本、富文本和打字机文本。</small></span>
   </a>
-  <a class="control-card" href="./02.文本与输入/button.html">
+  <a class="control-card" href="./button">
     <span class="control-icon">◉</span>
     <span class="control-info"><strong>Button</strong><small>接收点击操作并执行对应事件。</small></span>
   </a>
-  <a class="control-card" href="./02.文本与输入/text-box.html">
+  <a class="control-card" href="./text-box">
     <span class="control-icon">⌨</span>
     <span class="control-info"><strong>TextBox</strong><small>接收和编辑用户输入的文本。</small></span>
   </a>
@@ -61,19 +62,19 @@ sidebarSort: 1
 ## 数据与游戏内容
 
 <div class="control-grid">
-  <a class="control-card" href="./03.游戏内容/progress-bar.html">
+  <a class="control-card" href="./progress-bar">
     <span class="control-icon">▰</span>
     <span class="control-info"><strong>ProgressBar</strong><small>显示加载进度、血量或任务完成度。</small></span>
   </a>
-  <a class="control-card" href="./03.游戏内容/slot-view.html">
+  <a class="control-card" href="./slot-view">
     <span class="control-icon">▣</span>
     <span class="control-info"><strong>SlotView</strong><small>显示并装饰游戏中的物品栏槽位。</small></span>
   </a>
-  <a class="control-card" href="./03.游戏内容/item-view.html">
+  <a class="control-card" href="./item-view">
     <span class="control-icon">◇</span>
     <span class="control-info"><strong>ItemView</strong><small>在界面中渲染指定物品。</small></span>
   </a>
-  <a class="control-card" href="./03.游戏内容/entity-view.html">
+  <a class="control-card" href="./entity-view">
     <span class="control-icon">♙</span>
     <span class="control-info"><strong>EntityView</strong><small>在界面中渲染玩家或其他三维实体。</small></span>
   </a>
@@ -82,19 +83,19 @@ sidebarSort: 1
 ## 图片、媒体与嵌入
 
 <div class="control-grid">
-  <a class="control-card" href="./04.图片与媒体/image.html">
+  <a class="control-card" href="./image">
     <span class="control-icon">▧</span>
     <span class="control-info"><strong>Image</strong><small>显示纹理或其他图片资源。</small></span>
   </a>
-  <a class="control-card" href="./04.图片与媒体/media-view.html">
+  <a class="control-card" href="./media-view">
     <span class="control-icon">▶</span>
     <span class="control-info"><strong>MediaView</strong><small>播放视频和音频媒体。</small></span>
   </a>
-  <a class="control-card" href="./04.图片与媒体/spine-view.html">
+  <a class="control-card" href="./spine-view">
     <span class="control-icon">✦</span>
     <span class="control-info"><strong>SpineView</strong><small>加载并显示 Spine 骨骼动画。</small></span>
   </a>
-  <a class="control-card" href="./04.图片与媒体/web-view.html">
+  <a class="control-card" href="./web-view">
     <span class="control-icon">◎</span>
     <span class="control-info"><strong>WebView</strong><small>在界面中嵌入并显示网页。</small></span>
   </a>
@@ -102,10 +103,9 @@ sidebarSort: 1
 
 ## 开始使用
 
-- 第一次编写界面，请先阅读[结构详解与新手教程](../03.UI界面/01.UI界面/02.结构详解-新手教程.md)。
-- 不确定该选哪个容器时，请阅读[选择布局容器](../03.UI界面/05.布局/02.选择布局容器.md)。
-- 查找尺寸、对齐、边距等通用配置时，请阅读[公共属性](../03.UI界面/01.UI界面/07.公共属性.md)。
-- 查看所有控件的完整 YAML 示例，请前往[控件列表](../03.UI界面/01.UI界面/04.控件列表.md)。
+- 第一次编写界面，请先阅读[结构详解与新手教程](../ui/01-overview/02-structure-tutorial.md)。
+- 不确定该选哪个容器时，请阅读[选择布局容器](../ui/05-layout/02-choosing-a-container.md)。
+- 查找尺寸、对齐、边距等通用配置时，请阅读[公共属性](../ui/01-overview/03-common-properties.md)。
 
 <style>
 .control-grid {

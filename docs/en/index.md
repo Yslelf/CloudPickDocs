@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: View Documentation
-      link: /install/thanks
+      link: /en/
     - theme: alt
       text: Issues
       link: https://github.com/ZHI-CCC/CloudPickWiki/issues  # External link

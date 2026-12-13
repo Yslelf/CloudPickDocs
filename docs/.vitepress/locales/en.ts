@@ -25,6 +25,7 @@ const teekConfig = defineTeekConfig({
     sidebarOption: {
       initItems: false,
       collapsed: true,
+      titleFormMd: true,
     },
     autoFrontmatter: true, // 是否启用 autoFrontmatter 插件
     // autoFrontmatter 插件配置项
@@ -91,36 +92,6 @@ export default defineConfig({
     },
     nav: [
       { text: "Home", link: "/en/" },
-      {
-        text: "Installation",
-        link: "/en/install/",
-        activeMatch: "/en/install/",
-      },
-      { 
-        text: "Simple Functions", 
-        link: "/en/simplefunction/", 
-        activeMatch: "/en/simplefunction/" 
-      },
-      { 
-        text: "UI Interface", 
-        link: "/en/ui/", 
-        activeMatch: "/en/ui/" 
-      },
-      { 
-        text: "Models", 
-        link: "/en/model/", 
-        activeMatch: "/en/model/" 
-      },
-      { 
-        text: "Scripts", 
-        link: "/en/js/", 
-        activeMatch: "/en/js/" 
-      },
-      { 
-        text: "Development", 
-        link: "/en/develop/", 
-        activeMatch: "/en/develop/" 
-      },
     ],
   },
 });

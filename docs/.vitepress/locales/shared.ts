@@ -22,7 +22,7 @@ export default defineConfig({
   },
 
   vite: {
-    plugins: [Permalink(/* options */), Sidebar({ collapsed: true })],
+    plugins: [Permalink(/* options */), Sidebar({ collapsed: true, titleFormMd: true })],
     server: {
       allowedHosts: [
         'wiki.yunshimc.com',
