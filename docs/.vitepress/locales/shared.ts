@@ -47,7 +47,7 @@ export default defineConfig({
   },
 
   sitemap: {
-    hostname: "https://docs.yunshimc.com",
+    hostname: "https://docs.dotnet.website",
     transformItems: (items) => {
       const permalinkItemBak: typeof items = [];
       const permalinks = (globalThis as any).VITEPRESS_CONFIG.site.themeConfig

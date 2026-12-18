@@ -5,7 +5,7 @@ import en from "./locales/en"; // ⬅️ 导入英文配置
 
 // 🔗 国际化配置 - 激活多语言支持
 export default defineConfig({
-  base: '/CloudPickDocs/',
+  base: '/',
   ...shared,
   locales: {
     root: { label: "简体中文", ...zh }, // 默认中文语言
